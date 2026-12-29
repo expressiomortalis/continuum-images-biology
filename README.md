@@ -226,8 +226,7 @@ Pictures used on the event cards of [The Continuum Library](https://expressiomor
 | BIO-3790-1.webp | The human genome printed as books, in London | [Russ London, Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Wellcome_genome_bookcase.png) |
 | BIO-3805-1.webp | Karl Deisseroth in 2025 | [Cmichel67, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Karl_Deisseroth_by_Christopher_Michel,_December_16,_2025.jpg) |
 | BIO-3805-2.webp | How light opens the protein from algae | [Guido4, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:2026-Nobel-Prize-Channelrhodopsin-Hegasy_Illustration.png) |
-| BIO-3815-1.webp | Karl Deisseroth in 2025 | [Cmichel67, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Karl_Deisseroth_by_Christopher_Michel,_December_16,_2025.jpg) |
-| BIO-3815-2.webp | A tiny green alga of the kind that gave the light switch | [Environmental Protection Agency, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Chlamydomonas_EPA.jpg) |
+| BIO-3805-3.webp | A tiny green alga of the kind that gave the light switch | [Environmental Protection Agency, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Chlamydomonas_EPA.jpg) |
 | BIO-3820-1.webp | Shinya Yamanaka in 2014 | [文部科学省, Wikimedia Commons, CC BY 4.0](https://commons.wikimedia.org/wiki/File:Shinya_Yamanaka_20141226.jpg) |
 | BIO-3820-2.webp | Human cells that were turned back into stem cells | [NIH Image Gallery from Bethesda, Maryland, USA, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Human_induced_pluripotent_stem_cell_colony_(51816035910).jpg) |
 | BIO-3850-1.webp | The Tiktaalik fossil in Chicago | [Eduard Solà, Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Tiktaalik_Chicago.JPG) |
